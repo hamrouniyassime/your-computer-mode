@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "your computer mode — THE Z AI Agent",
+  "version": "1.0.2",
+  "description": "يربط متصفحك الشخصي بمود \"your computer mode\" داخل THE Z AI Agent، ليتحكم الذكاء الاصطناعي بتبويب متصفحك الحالي بموافقتك الصريحة، خطوة بخطوة، مع عرض كل إجراء فور حدوثه.",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://localhost:*/*",
+    "http://*:7860/*",
+    "https://thezaiagentbeta.up.railway.app/*",
+    "https://*.up.railway.app/*",
+    "https://*.onrender.com/*",
+    "ws://localhost:*/*",
+    "wss://thezaiagentbeta.up.railway.app/*",
+    "wss://*.up.railway.app/*",
+    "wss://*.onrender.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "your computer mode"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
